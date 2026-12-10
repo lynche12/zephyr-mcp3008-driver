@@ -1,0 +1,9 @@
+description: Microchip MCP3008 10-bit 8-channel SPI ADC
+
+compatible: "microchip,mcp3008"
+
+include: [adc-controller.yaml, spi-device.yaml]
+
+properties:
+  "#io-channel-cells":
+    const: 1

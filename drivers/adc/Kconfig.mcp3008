@@ -1,0 +1,12 @@
+# MCP3008 ADC configuration options
+
+# SPDX-License-Identifier: Apache-2.0
+
+config ADC_MCP3008
+	bool "MCP3008 10-bit 8-channel SPI ADC driver"
+	default y
+	depends on DT_HAS_MICROCHIP_MCP3008_ENABLED
+	select SPI
+	help
+	  Enable the MCP3008 ADC driver. The MCP3008 is an 8-channel,
+	  10-bit SAR converter with an SPI interface.

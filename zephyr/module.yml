@@ -1,0 +1,6 @@
+name: mcp3008
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .
